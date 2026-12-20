@@ -2,7 +2,7 @@
   
 # Vanish Menu
 
-Best gorila tag mod menu, has over 70+ undetected & overpowered mods
+Best mod menu, has over 70+ undetected & overpowered mods
 
 Join the discord for more updates & info about the project -> https://discord.gg/pyU84bn2YP
 
